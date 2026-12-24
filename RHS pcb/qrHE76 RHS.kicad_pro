@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -509,7 +509,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "qrHE64 RHS.kicad_pro",
+    "filename": "qrHE76 RHS.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -575,7 +575,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "qrHE76 RHS.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -705,8 +705,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "qrHE64 RHS.kicad_sch",
-        "name": "qrHE64 RHS",
+        "filename": "qrHE76 RHS.kicad_sch",
+        "name": "qrHE76 RHS",
         "uuid": "95b30c2e-ff8e-48f2-8ba0-52f956fa93a3"
       }
     ],

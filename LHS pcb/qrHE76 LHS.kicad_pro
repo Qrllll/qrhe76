@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -78,19 +78,19 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|105443750|38973750|04a1327c-7896-4fed-9b2c-37cd71878fcb|e531c6b6-78b6-4806-b7fc-2db19b289d92",
+          "hole_clearance|92200000|21114375|450f46c7-a0cd-4d56-91d2-f0afeeeb5567|0818d79d-7031-4b1c-bfd8-c191276f488b",
           ""
         ],
         [
-          "hole_clearance|105443750|38973750|7f034b2d-e796-4696-8bef-366c49a5ecc1|e531c6b6-78b6-4806-b7fc-2db19b289d92",
+          "hole_clearance|92200000|21114375|55d3f342-0fce-404b-821a-6f0db90dd465|0818d79d-7031-4b1c-bfd8-c191276f488b",
           ""
         ],
         [
-          "hole_clearance|99343750|38973750|450f46c7-a0cd-4d56-91d2-f0afeeeb5567|0818d79d-7031-4b1c-bfd8-c191276f488b",
+          "hole_clearance|98300000|21114375|04a1327c-7896-4fed-9b2c-37cd71878fcb|e531c6b6-78b6-4806-b7fc-2db19b289d92",
           ""
         ],
         [
-          "hole_clearance|99343750|38973750|55d3f342-0fce-404b-821a-6f0db90dd465|0818d79d-7031-4b1c-bfd8-c191276f488b",
+          "hole_clearance|98300000|21114375|7f034b2d-e796-4696-8bef-366c49a5ecc1|e531c6b6-78b6-4806-b7fc-2db19b289d92",
           ""
         ]
       ],
@@ -523,7 +523,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "qrHE64 LHS.kicad_pro",
+    "filename": "qrHE76 LHS.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -591,7 +591,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "qrHE76 LHS.step",
       "svg": "",
       "vrml": ""
     },
@@ -718,8 +718,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "qrHE64 LHS.kicad_sch",
-        "name": "qrHE64 LHS",
+        "filename": "qrHE76 LHS.kicad_sch",
+        "name": "qrHE76 LHS",
         "uuid": "cfa8ff1f-626c-42c8-ac9e-da2f7b3fb0f8"
       }
     ],
