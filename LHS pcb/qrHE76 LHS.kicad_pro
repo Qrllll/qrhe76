@@ -78,19 +78,19 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|92200000|21114375|450f46c7-a0cd-4d56-91d2-f0afeeeb5567|0818d79d-7031-4b1c-bfd8-c191276f488b",
+          "hole_clearance|100681250|23495625|04a1327c-7896-4fed-9b2c-37cd71878fcb|e531c6b6-78b6-4806-b7fc-2db19b289d92",
           ""
         ],
         [
-          "hole_clearance|92200000|21114375|55d3f342-0fce-404b-821a-6f0db90dd465|0818d79d-7031-4b1c-bfd8-c191276f488b",
+          "hole_clearance|100681250|23495625|7f034b2d-e796-4696-8bef-366c49a5ecc1|e531c6b6-78b6-4806-b7fc-2db19b289d92",
           ""
         ],
         [
-          "hole_clearance|98300000|21114375|04a1327c-7896-4fed-9b2c-37cd71878fcb|e531c6b6-78b6-4806-b7fc-2db19b289d92",
+          "hole_clearance|94581250|23495625|450f46c7-a0cd-4d56-91d2-f0afeeeb5567|0818d79d-7031-4b1c-bfd8-c191276f488b",
           ""
         ],
         [
-          "hole_clearance|98300000|21114375|7f034b2d-e796-4696-8bef-366c49a5ecc1|e531c6b6-78b6-4806-b7fc-2db19b289d92",
+          "hole_clearance|94581250|23495625|55d3f342-0fce-404b-821a-6f0db90dd465|0818d79d-7031-4b1c-bfd8-c191276f488b",
           ""
         ]
       ],
@@ -729,7 +729,7 @@
   "sheets": [
     [
       "cfa8ff1f-626c-42c8-ac9e-da2f7b3fb0f8",
-      "qrHE64 LHS"
+      "qrHE76 LHS"
     ]
   ],
   "text_variables": {},
